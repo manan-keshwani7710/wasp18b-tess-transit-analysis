@@ -217,6 +217,9 @@ tempCodeRunnerFile.py
 # Marimo
 marimo/_static/
 marimo/_lsp/
+# Downloaded TESS light curve data
+data/
+*.fits
 __marimo__/
 
 # Streamlit
