@@ -53,7 +53,7 @@ For WASP-18b, $\\delta \\approx 0.01$ ($1%$), which immediately tells us $R\_p /
 1. Clone this repository:
 
 ```bash
-   git clone https://github.com/curryson30/wasp18b-tess-transit-analysis.git
+   git clone https://github.com/manan-keshwani7710/wasp18b-tess-transit-analysis.git
    cd wasp18b-tess-transit-analysis
    ```
 
